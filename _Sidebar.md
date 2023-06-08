@@ -1,1 +1,1 @@
-$\deltaa=b$
+$\delta a=b$
