@@ -4,4 +4,4 @@
   - [Linux](wiki/Installation-Linux)
 - Usage
   - [Tutorial](wiki/Usage-Tutorial)
-  - [Advanced](wiki/Usage-Advanced)
+  - [Advanced](wiki2)
