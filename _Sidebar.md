@@ -3,5 +3,5 @@
   - [Windows](wiki/Installation-Windows)
   - [Linux](wiki/Installation-Linux)
 - Usage
-  - [Tutorial](wiki/Usage-Tutorial)
+  - [Tutorial](Usage-Tutorial)
   - [Advanced](wiki2)
