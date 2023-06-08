@@ -1,2 +1,7 @@
-Theories
-how to use
+- [Home](wiki/Home)
+- Installation
+  - [Windows](wiki/Installation-Windows)
+  - [Linux](wiki/Installation-Linux)
+- Usage
+  - [Tutorial](wiki/Usage-Tutorial)
+  - [Advanced](wiki/Usage-Advanced)
